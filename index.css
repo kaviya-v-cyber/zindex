@@ -1,0 +1,22 @@
+img{
+position: absolute;
+top: 0px;
+left: 50%;
+height: 500px;
+width: 500px;
+z-index: -1;
+}
+.img{
+   position: absolute;
+   top: 50%;
+   left: 0px;
+   height: 250px;
+   width: 250px;
+   z-index: 1;
+}
+div{
+position: absolute;
+top: 100px;
+left: 0px;
+z-index: 1;
+}
